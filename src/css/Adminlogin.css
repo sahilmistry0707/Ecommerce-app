@@ -1,0 +1,99 @@
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("C:\Users\Lenovo\Desktop\Project\ecommerce-app\public\e-commerce-1920-x-1080-wallpaper-tb4uqckgoo0883zw.jpg")
+      center/cover no-repeat;
+  font-family: "Poppins", sans-serif;
+}
+
+.login-card {
+  height: 450px;
+  width:450px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+  color: #fff;
+}
+
+
+.login-card h2 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+  border: none;
+  font-size: 14px;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #ff9800;
+}
+
+
+.form-floating label {
+  font-size: 13px;
+  color: #555;
+}
+
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 152, 0, 0.6);
+}
+
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 12px;
+  transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+  background: #fff;
+  color: #ff5722;
+}
+
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 25px;
+  }
+}

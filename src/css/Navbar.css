@@ -1,0 +1,119 @@
+ 
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+.Home-box{
+    cursor: pointer;
+}
+
+.nav-container {
+    width: 1500px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    margin-right: 100px;
+}
+
+
+.logon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 24px;
+    font-weight: 600;
+    color:#fff;
+    padding-right: 500px;
+    width:200px;
+    
+}
+
+.logon i {
+     color: #fff;
+}
+
+
+.search-box {
+    flex: 1;
+    max-width: 800px;
+    margin: 0 40px ;
+    display: flex;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid black;
+
+    margin-right: 100px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    outline: none;
+     
+}
+
+.search-box button {
+    background: #ff6a00;
+    border: none;
+    padding: 0 18px;
+    color: #fff;
+    cursor: pointer;
+    
+}
+
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.cart {
+    margin-left: 100px;
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: #ff3b3b;
+    color: #fff;
+    font-size: 11px;
+    padding: 3px 6px;
+    border-radius: 50%;
+}
+
+/* Profile */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px;
+  background-color: #0d6efd;
+}
+
+

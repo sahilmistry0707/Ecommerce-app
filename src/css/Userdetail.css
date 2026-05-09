@@ -1,0 +1,71 @@
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-card {
+  border-radius: 16px;
+  border: none;
+}
+
+.admin-header {
+  background: linear-gradient(135deg, #1f2933, #111827);
+  color: #fff;
+  border-radius: 16px 16px 0 0;
+  padding: 15px 20px;
+}
+
+.admin-header h4{
+    color: #fff;
+}
+
+.search-input {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.user-table thead {
+  background: #111827;
+  color: #fff;
+}
+
+.user-table th {
+  font-weight: 600;
+}
+
+.user-table tbody tr:hover {
+  background-color: #f1f5f9;
+  cursor: pointer;
+}
+
+.uid {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Role Badges */
+.role-user {
+  background-color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.role-admin {
+  background-color: #dc2626;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+
+@media (max-width: 768px) {
+  .admin-header h4 {
+    font-size: 16px;
+  }
+
+  .uid {
+    max-width: 100px;
+    word-break: break-all;
+  }
+}

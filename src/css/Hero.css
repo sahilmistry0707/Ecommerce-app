@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #0f172a;
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+.navbar nav a {
+  color: #fff;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar nav a:hover {
+  color: #38bdf8;
+}
+
+
+.hero {
+  height: 90vh;
+  background: White(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url("images/hero-bg.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #000;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  color: #38bdf8;
+}
+
+.hero-content span {
+  color: #38bdf8;
+}
+
+.hero-content p {
+  color: #000;
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 14px 30px;
+  margin: 0 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #38bdf8;
+  color: #000;
+}
+
+.primary:hover {
+  background: #0ea5e9;
+}
+
+.secondary {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.secondary:hover {
+  background: #fff;
+  color: #000;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  width: 250px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.45);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+
+footer {
+  background: #0f172a;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+.btn1{
+  transform: translateY(-2px);
+  padding: 12px;
+  background:linear-gradient(135deg, #ff9800, #ff5722);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.btn2{
+   transform: translateY(-2px);
+   margin: 20px;
+  padding: 12px;
+  background:linear-gradient(135deg, #ff9800, #ff5722);
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}

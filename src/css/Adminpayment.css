@@ -1,0 +1,74 @@
+/* Container */
+.container {
+  max-width: 1100px;
+}
+
+/* Heading */
+h2 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Table Styling */
+.table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table th {
+  background: #212529;
+  color: #fff;
+  font-size: 14px;
+  padding: 14px;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  padding: 12px;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+/* Hover Effect */
+.table-hover tbody tr:hover {
+  background-color: #f5f5f5;
+  transition: 0.3s ease;
+}
+
+/* Receipt Button */
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  border: none;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #218838, #1ea97c);
+  transform: scale(1.05);
+}
+
+/* Empty Row */
+.table td[colspan] {
+  padding: 20px;
+  font-weight: 500;
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}

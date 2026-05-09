@@ -1,0 +1,208 @@
+/* Categories Section */
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.cat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cat img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.cat span {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.cat:hover {
+  transform: scale(1.08);
+}
+
+.cat:hover span {
+  color: #2874f0; /* Flipkart blue */
+}
+
+/* Carousel Section */
+.carousel {
+  width: 95%;
+  margin: auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.carousel img {
+  height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Carousel controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 100% 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .carousel img {
+    height: 220px;
+  }
+}
+
+/* ================= SLIDER ================= */
+.product-slider {
+  position: relative;
+  padding: 10px 40px;
+  background: #fff;
+}
+
+/* ================= TRACK ================= */
+.product-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.product-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================= CARD ================= */
+.product-card {
+  min-width: 200px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px;
+  transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* ================= IMAGE ================= */
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+/* ================= TITLE ================= */
+.product-card .title {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 8px 0;
+  color: #212121;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ================= OFFER ================= */
+.offer {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.off {
+  background: #e60023;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.deal {
+  color: #e60023;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ================= PRICE ================= */
+.price {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.price span {
+  font-size: 13px;
+  text-decoration: line-through;
+  color: #878787;
+  margin-left: 6px;
+}
+
+/* ================= ARROWS ================= */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  width: 36px;
+  height: 80px;
+  cursor: pointer;
+  font-size: 26px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.nav-btn.left {
+  left: 0;
+  border-radius: 0 6px 6px 0;
+}
+
+.nav-btn.right {
+  right: 0;
+  border-radius: 6px 0 0 6px;
+}
+
+.price button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 0;
+  background: #2874f0;
+  border: 1px solid #2874f0;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.price button:hover {
+    background: linear-gradient(90deg, #0b5ed7, #084298);
+
+}
+
+
